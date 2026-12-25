@@ -1,0 +1,286 @@
+src/components/MemoryBadge.tsx: return date.toLocaleTimeString(lang === 'ar' ? 'ar-DZ' : 'fr-FR', {
+src/components/MemoryBadge.tsx: return date.toLocaleDateString(lang === 'ar' ? 'ar-DZ' : 'fr-FR', {
+src/components/MemoryBadge.tsx: {lang === 'ar' ? "الذاكرة النشطة" : "Mémoire Active"}
+src/components/MemoryBadge.tsx: <p className="text-xs font-bold">{lang === 'ar' ? "الجزائر (DzBac Cloud)" : "Algérie (DzBac Cloud)"}</p>
+src/components/StudyCalendar.tsx: message: lang === 'ar' ? `لقد ربحت ${pointsEarned} نقطة!` : `Tu as gagné ${pointsEarned} points !`,
+src/components/StudyCalendar.tsx: const title = lang === 'ar' ? 'برنامج المراجعة - Bac Tracker' : 'Planning de Révision - Bac Tracker';
+src/components/StudyCalendar.tsx: alert(lang === 'ar' ? "تم ربط التقويم بنجاح (محاكاة)." : "Calendrier lié avec succès (simulation).");
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "التقويم الذكي" : "Calendrier Intelligent"}
+src/components/StudyCalendar.tsx: title={lang === 'ar' ? f.label.ar : f.label.fr}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? f.label.ar : f.label.fr}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "أسبوع" : "Semaine"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "يوم" : "Jour"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "إضافة حصة" : "Ajouter session"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "توليد ذكي" : "Planning IA"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "تصدير PDF" : "Exporter PDF"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "Google" : "Google"}
+src/components/StudyCalendar.tsx: morning: lang === 'ar' ? 'الصباح (08:00 - 12:00)' : 'Matin (08:00 - 12:00)',
+src/components/StudyCalendar.tsx: afternoon: lang === 'ar' ? 'المساء (13:30 - 17:30)' : 'Après-midi (13:30 - 17:30)',
+src/components/StudyCalendar.tsx: evening: lang === 'ar' ? 'الليل (19:00 - 22:30)' : 'Soir (19:00 - 22:30)'
+src/components/StudyCalendar.tsx: lang === 'ar' ? "تم الإنجاز" : "Terminé"
+src/components/StudyCalendar.tsx: lang === 'ar' ? "إكمال الحصة" : "Compléter la session"
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "مساحة حرة" : "Espace libre"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "حصة جديدة" : "Nouvelle Session"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "إضافة حصة مراجعة يدوياً" : "Ajoute manuellement une session"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "العنوان" : "Titre"}
+src/components/StudyCalendar.tsx: placeholder={lang === 'ar' ? "مثال: مراجعة الرياضيات - الدوال" : "Ex: Révision Maths"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "التاريخ" : "Date"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "الساعة" : "Heure"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "المدة (دقائق)" : "Durée (min)"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "المادة" : "Matière"}
+src/components/StudyCalendar.tsx: placeholder={lang === 'ar' ? "رياضيات، علوم، فيزياء..." : "Maths, Physique..."}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "الوصف" : "Description"}
+src/components/StudyCalendar.tsx: placeholder={lang === 'ar' ? "تفاصيل الحصة والدروس المراد مراجعتها..." : "Détails de la session..."}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "إلغاء" : "Annuler"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "إضافة" : "Ajouter"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "تعديل الحصة" : "Modifier Session"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "العنوان" : "Titre"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "التاريخ" : "Date"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "الساعة" : "Heure"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "المدة (دقائق)" : "Durée (min)"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "الوصف" : "Description"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "إلغاء" : "Annuler"}
+src/components/StudyCalendar.tsx: {lang === 'ar' ? "حفظ التغييرات" : "Enregistrer"}
+src/components/Settings.tsx: }[lang === 'ar' ? 'ar' : 'fr'];
+src/components/Settings.tsx: {lang === 'ar' ? 'المظهر والألوان' : 'Thème & Couleurs'}
+src/components/Settings.tsx: {lang === 'ar' ? 'اختر اللون الرئيسي للتطبيق' : 'Personnalise les couleurs de ton espace.'}
+src/components/Settings.tsx: {lang === 'ar' ? 'إرسال تذكير تجريبي الآن' : 'Envoyer un rappel de test maintenant'}
+src/components/Settings.tsx: {lang === 'ar' ? 'الحساب' : 'Compte'}
+src/components/Settings.tsx: {lang === 'ar' ? 'تسجيل الخروج من حسابك للتبديل بين الحسابات' : 'Déconnecte-toi de ton compte en toute sécurité.'}
+src/components/Settings.tsx: {lang === 'ar' ? 'تسجيل الخروج' : 'Déconnexion'}
+src/components/Gamification.tsx: {lang === 'ar' ? "مغلق" : lang === 'en' ? "Locked" : lang === 'es' ? "Bloqueado" : "Verrouillé"}
+src/components/Chatbot.tsx: parts: [{ text: lang === 'ar' ? `مرحباً ${userProfile.displayName}! أنا مساعدك DzBac. كيف يمكنني مساعدتك اليوم؟` :
+src/components/Chatbot.tsx: {lang === 'ar' ? "متصل لمساعدتك" : "En ligne pour t'aider"}
+src/components/Chatbot.tsx: placeholder={lang === 'ar' ? "اطرح سؤالك هنا..." :
+src/components/Sidebar.tsx: { id: 'calendar', label: lang === 'ar' ? 'التقويم' : 'Calendrier', icon: Calendar },
+src/components/Sidebar.tsx: { id: 'average', label: lang === 'ar' ? 'حساب المعدل' : 'Moyenne', icon: Calculator },
+src/components/Sidebar.tsx: { id: 'analytics', label: lang === 'ar' ? 'التحليلات' : 'Analytics', icon: BarChart3 },
+src/components/Sidebar.tsx: { id: 'settings', label: lang === 'ar' ? 'الإعدادات' : 'Paramètres', icon: SettingsIcon },
+src/components/Sidebar.tsx: { id: 'dashboard', label: lang === 'ar' ? 'البداية' : 'Home', icon: LayoutDashboard },
+src/components/Sidebar.tsx: { id: 'calendar', label: lang === 'ar' ? 'التقويم' : 'Planning', icon: Calendar },
+src/components/Sidebar.tsx: initial={{ x: lang === 'ar' ? '100%' : '-100%' }}
+src/components/Sidebar.tsx: exit={{ x: lang === 'ar' ? '100%' : '-100%' }}
+src/components/Sidebar.tsx: lang === 'ar' ? "right-0" : "left-0"
+src/components/Sidebar.tsx: dir={lang === 'ar' ? 'rtl' : 'ltr'}
+src/components/Sidebar.tsx: )} dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+src/components/Sidebar.tsx: lang === 'ar' ? "-right-1" : "-left-1"
+src/components/Onboarding.tsx: <div className="min-h-screen flex flex-col bg-white p-6 md:p-12" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+src/components/StudyGoals.tsx: <label className="text-xs font-bold text-slate-500 uppercase tracking-wider">{lang === 'ar' ? 'المادة' : 'Matière'}</label>
+src/components/StudyGoals.tsx: <option value="">{lang === 'ar' ? 'هدف عام' : 'Objectif global'}</option>
+src/components/AITools.tsx: {analysis ? (lang === 'ar' ? 'إعادة التحليل' : 'Relancer l\'analyse') : t.analyze_notes}
+src/components/AITools.tsx: {lang === 'ar' ? "أضف علاماتك في لوحة التحكم للسماح بالتحليل." : "Ajoute tes notes dans le tableau de bord pour permettre l'analyse."}
+src/components/AITools.tsx: <h3 className="text-xl font-bold text-slate-900">{lang === 'ar' ? 'مخطط الدراسة الذكي' : 'Plan d\'étude Intelligent'}</h3>
+src/components/AITools.tsx: {lang === 'ar' ? 'احصل على جدول مخصص بناءً على أدائك وأهدافك.' : 'Obtiens un emploi du temps personnalisé basé sur tes performances.'}
+src/components/AITools.tsx: {studyPlan.length > 0 ? (lang === 'ar' ? 'تحديث المخطط' : 'Actualiser le plan') : (lang === 'ar' ? 'إنشاء المخطط' : 'Générer mon plan')}
+src/components/AITools.tsx: {lang === 'ar' ? 'يوم' : 'JOUR'} {selectedDayOffset + 1}
+src/components/AITools.tsx: {new Date(new Date().getTime() + (selectedDayOffset * 24 * 60 * 60 * 1000)).toLocaleDateString(lang === 'ar' ? 'ar-DZ' : 'fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}
+src/components/AITools.tsx: {lang === 'ar' ? 'لا توجد جلسات مقررة لهذا اليوم.' : 'Aucune session prévue pour ce jour.'}
+src/components/AITools.tsx: <h3 className="text-xl font-bold text-slate-900">{lang === 'ar' ? "رفع الملفات" : "Charger des fichiers"}</h3>
+src/components/AITools.tsx: {lang === 'ar' ? "ارفع دروسك أو ملخصاتك لاستخدامها مع الذكاء الاصطناعي." : "Charge tes cours ou résumés pour les utiliser avec l'IA."}
+src/components/AITools.tsx: <p className="font-bold text-slate-900 mb-1">{lang === 'ar' ? "اضغط للرفع" : "Clique pour uploader"}</p>
+src/components/AITools.tsx: <p className="text-xs text-slate-400">{lang === 'ar' ? "أي صيغة (PDF, DOCX, JPG...)" : "Tous formats (PDF, DOCX, JPG...)"}</p>
+src/components/AITools.tsx: {lang === 'ar' ? 'مختار' : 'Sélectionné'}
+src/components/AITools.tsx: <p className="text-xs text-slate-400 font-bold uppercase tracking-widest">{lang === 'ar' ? "لا توجد ملفات" : "Aucun fichier"}</p>
+src/components/AITools.tsx: {lang === 'ar' ? "أنشئ بطاقات مراجعة بنقرة واحدة." : "Crée des cartes de révision en un clic."}
+src/components/AITools.tsx: placeholder={lang === 'ar' ? "الموضوع (مثال: الانقسام الخيطي، ثورة التحرير...)" : "Sujet (ex: La mitose, Guerre de libération...)"}
+src/components/AITools.tsx: {isGeneratingFlashcards ? (lang === 'ar' ? 'جاري التوليد...' : 'Génération...') : t.generate}
+src/components/AITools.tsx: {lang === 'ar' ? "ملخصات منظمة للبكالوريا الجزائرية." : "Des résumés structurés pour le Bac algérien."}
+src/components/AITools.tsx: placeholder={lang === 'ar' ? "الموضوع (مثال: النهايات والاتصال، الأحماض...)" : "Sujet (ex: Limites et continuité, Les acides...)"}
+src/components/AITools.tsx: {isGeneratingSummary ? (lang === 'ar' ? 'جاري التوليد...' : 'Génération...') : t.generate}
+src/components/AITools.tsx: {lang === 'ar' ? 'متصفحك لا يدعم تشغيل الفيديو.' : 'Votre navigateur ne supporte pas la lecture de vidéos.'}
+src/components/Dashboard.tsx: const l = labels[lang === 'ar' ? 'ar' : 'fr'];
+src/components/Dashboard.tsx: const title = lang === 'ar' ? "تذكير بالمهمة! 🔔" : "Rappel de tâche ! 🔔";
+src/components/Dashboard.tsx: const message = lang === 'ar' ? `حان وقت: ${task.title}` : `C'est l'heure de : ${task.title}`;
+src/components/Dashboard.tsx: lang === 'ar' ? "تم ضبط التذكير 🔔" : "Rappel configuré 🔔",
+src/components/Dashboard.tsx: lang === 'ar' ? `سوف نذكرك في البكالوريا!` : `On te rappellera ça le moment venu !`,
+src/components/Dashboard.tsx: lang === 'ar' ? "تم إعادة ضبط التقدم" : "Progression réinitialisée",
+src/components/Dashboard.tsx: lang === 'ar' ? "تم تصفير جميع نسب التقدم." : "Toutes les progressions ont été remises à zéro.",
+src/components/Dashboard.tsx: {lang === 'ar' ? `مرحباً، ${userProfile.displayName}` : `Bonjour, ${userProfile.displayName}`} 👋
+src/components/Dashboard.tsx: {lang === 'ar' ? "جاهز للدراسة اليوم؟" : "Prêt à transformer tes efforts en réussite aujourd'hui ?"}
+src/components/Dashboard.tsx: <p className="text-xl md:text-2xl font-black text-orange-600 leading-none">{userProfile.currentStreak || 0} {lang === 'ar' ? 'أيام' : 'Jours'}</p>
+src/components/Dashboard.tsx: {lang === 'ar' ? "الجلسات القادمة" : "Prochaines sessions"}
+src/components/Dashboard.tsx: {lang === 'ar' ? "رؤية الكل" : "Voir tout"}
+src/components/Dashboard.tsx: <span className="truncate">{new Date(session.date).toLocaleDateString(lang === 'ar' ? 'ar-EG' : 'fr-FR', { day: 'numeric', month: 'short' })}</span>
+src/components/Dashboard.tsx: {lang === 'ar' ? "لا توجد جلسات مبرمجة حالياً." : "Aucune session programmée pour le moment."}
+src/components/Dashboard.tsx: <h3 className="text-xl md:text-2xl font-black text-slate-900">{lang === 'ar' ? "اليوم" : "Aujourd'hui"}</h3>
+src/components/Dashboard.tsx: {completedToday}/{todayTasks.length} {lang === 'ar' ? "مهام" : "tâches"}
+src/components/Dashboard.tsx: placeholder={lang === 'ar' ? "البحث عن مادة..." : "Rechercher une matière..."}
+src/components/Dashboard.tsx: <option value="low">{lang === 'ar' ? 'منخفضة' : 'Basse'}</option>
+src/components/Dashboard.tsx: <option value="medium">{lang === 'ar' ? 'متوسطة' : 'Moyenne'}</option>
+src/components/Dashboard.tsx: <option value="high">{lang === 'ar' ? 'عالية' : 'Haute'}</option>
+src/components/Dashboard.tsx: <option value="">{lang === 'ar' ? 'المادة' : 'Matière'}</option>
+src/components/Dashboard.tsx: <span className="font-bold">{lang === 'ar' ? 'إضافة' : 'Ajouter'}</span>
+src/components/Dashboard.tsx: <span className="text-xs font-bold text-slate-500">{lang === 'ar' ? 'تذكير:' : 'Rappel:'}</span>
+src/components/Dashboard.tsx: {lang === 'ar' ? 'إلغاء' : 'Annuler'}
+src/components/Dashboard.tsx: <option value="all">{lang === 'ar' ? 'كل الأولويات' : 'Priorités'}</option>
+src/components/Dashboard.tsx: <option value="high">{lang === 'ar' ? 'عالية' : 'Haute'}</option>
+src/components/Dashboard.tsx: <option value="medium">{lang === 'ar' ? 'متوسطة' : 'Moyenne'}</option>
+src/components/Dashboard.tsx: <option value="low">{lang === 'ar' ? 'منخفضة' : 'Basse'}</option>
+src/components/Dashboard.tsx: <option value="date">{lang === 'ar' ? 'تاريخ الاستحقاق' : 'Date d\'échéance'}</option>
+src/components/Dashboard.tsx: <option value="priority">{lang === 'ar' ? 'الأولوية' : 'Priorité'}</option>
+src/components/Dashboard.tsx: {taskSortOrder === 'asc' ? (lang === 'ar' ? 'تصاعدي' : 'Croissant') : (lang === 'ar' ? 'تنازلي' : 'Décroissant')}
+src/components/Dashboard.tsx: const subj = task.subject || (lang === 'ar' ? 'عام' : 'Général');
+src/components/Dashboard.tsx: {subject} • {subjectTasks.length} {lang === 'ar' ? 'مهام' : 'tâches'}
+src/components/Dashboard.tsx: {task.priority === 'high' ? (lang === 'ar' ? 'عالية' : 'Haute') :
+src/components/Dashboard.tsx: task.priority === 'medium' ? (lang === 'ar' ? 'متوسطة' : 'Moyenne') :
+src/components/Dashboard.tsx: (lang === 'ar' ? 'منخفضة' : 'Basse')}
+src/components/Dashboard.tsx: {lang === 'ar' ? 'التقدم' : 'Progression'}
+src/components/Dashboard.tsx: {lang === 'ar' ? 'اسحب للتعديل' : 'Glisser pour ajuster'}
+src/components/Dashboard.tsx: {lang === 'ar' ? "لا توجد مهام لليوم. استمتع بوقتك!" : "Aucune tâche pour aujourd'hui. Profite bien !"}
+src/components/Dashboard.tsx: <h3 className="text-2xl font-black text-slate-900">{lang === 'ar' ? "التقدم" : "Progression"}</h3>
+src/components/Dashboard.tsx: title={lang === 'ar' ? "إعادة ضبط" : "Réinitialiser"}
+src/components/Dashboard.tsx: {lang === 'ar' ? "حالة المواد" : "Statut détaillé par matière"}
+src/components/Dashboard.tsx: {lang === 'ar' ? "مكتمل" : "Terminé"}
+src/components/Dashboard.tsx: {s.completedTasks}/{s.totalTasks} {lang === 'ar' ? "مهام" : "tâches"}
+src/components/Dashboard.tsx: {lang === 'ar' ? "أهداف" : "Objectifs"}
+src/components/Dashboard.tsx: {lang === 'ar' ? "أهداف الدراسة" : "Objectifs de révision"}
+src/components/Dashboard.tsx: {studyGoals.filter(g => g.currentValue >= g.targetValue).length}/{studyGoals.length} {lang === 'ar' ? "مكتمل" : "atteints"}
+src/components/Dashboard.tsx: {goal.subject || (lang === 'ar' ? 'عام' : 'Général')}
+src/components/Dashboard.tsx: {lang === 'ar' ? "لم يتم تحديد أهداف مراجعة بعد." : "Aucun objectif de révision fixé pour le moment."}
+src/components/Dashboard.tsx: {lang === 'ar' ? "وصول سريع" : "Accès rapide"}
+src/components/Dashboard.tsx: <span className="font-bold">{lang === 'ar' ? "تلخيص درس" : "Résumer cours"}</span>
+src/components/Dashboard.tsx: <span className="font-bold">{lang === 'ar' ? "إنشاء كويز" : "Créer quiz"}</span>
+src/components/Dashboard.tsx: <span className="font-bold">{lang === 'ar' ? "رؤية الجدول" : "Voir planning"}</span>
+src/components/Dashboard.tsx: {lang === 'ar' ? "تخطيط الغد" : "Planning demain"}
+src/components/Dashboard.tsx: <h3 className="text-xl font-black text-slate-900">{lang === 'ar' ? "إحصائيات الوقت" : "Statistiques de Temps"}</h3>
+src/components/Dashboard.tsx: {lang === 'ar' ? "معدل الساعات والدقائق" : "Taux d'heures et minutes d'étude hebdomadaire"}
+src/components/Dashboard.tsx: {lang === 'ar' ? "حذف المهمة؟" : "Supprimer ?"}
+src/components/Dashboard.tsx: {lang === 'ar' ? `هل أنت متأكد أنك تريد حذف "${taskToDelete.title}"؟` : `Es-tu sûr de vouloir supprimer "${taskToDelete.title}" ?`}
+src/components/Dashboard.tsx: {lang === 'ar' ? "إلغاء" : "Annuler"}
+src/components/Dashboard.tsx: {lang === 'ar' ? "حذف" : "Supprimer"}
+src/components/Dashboard.tsx: {lang === 'ar' ? "نقاط اليقظة" : "Focus"}
+src/components/Dashboard.tsx: {lang === 'ar' ? "التفاصيل" : "Détails"}
+src/components/Dashboard.tsx: {lang === 'ar' ? "مواد مهملة" : "Matières Négligées"}
+src/components/Dashboard.tsx: {lang === 'ar' ? "مواد ضعيفة" : "Matières Faibles"}
+src/components/Dashboard.tsx: {lang === 'ar' ? "كل شيء تحت السيطرة !" : "Tout est sous contrôle !"} ✨
+src/components/Dashboard.tsx: { id: 'work', label: lang === 'ar' ? 'عمل' : 'Focus', icon: Timer },
+src/components/Dashboard.tsx: { id: 'short', label: lang === 'ar' ? 'راحة' : 'Pause', icon: Coffee }
+src/components/Dashboard.tsx: {lang === 'ar' ? 'اختر مادة للتركيز' : 'Matière à réviser'}
+src/components/Dashboard.tsx: <option value="">{lang === 'ar' ? 'عام' : 'Général'}</option>
+src/components/Dashboard.tsx: ? (lang === 'ar' ? 'إيقاف الجلسة' : 'Arrêter session')
+src/components/Dashboard.tsx: : (lang === 'ar' ? 'ابدأ الجلسة' : 'Démarrer session')
+src/components/Dashboard.tsx: const dateStr = today.toLocaleDateString(lang === 'ar' ? 'ar-DZ' : 'fr-FR', {
+src/components/Dashboard.tsx: {lang === 'ar' ? "ذاكرة اليوم" : "Mémoire du jour"}
+src/components/Dashboard.tsx: ? (lang === 'ar' ? `أكملت: ${log.title}` : `Terminé : ${log.title}`)
+src/components/RewardModal.tsx: {lang === 'ar' ? 'لقب جديد!' : 'Nouveau Titre Débloqué !'}
+src/components/RewardModal.tsx: {lang === 'ar' ? 'أحسنت!' : 'Félicitations !'}
+src/components/RewardModal.tsx: {lang === 'ar' ? 'لقد ربحت نقاط خبرة إضافية لجهودك!' : 'Tu as gagné des points d\'expérience pour tes efforts !'}
+src/components/RewardModal.tsx: {lang === 'ar' ? 'متابعة' : 'Continuer l\'aventure'}
+src/components/SubjectRaceChart.tsx: {lang === 'ar' ? "تحديث مباشر" : "Live Rankings"}
+src/components/SubjectRaceChart.tsx: {lang === 'ar' ? 'بناءً على التقدم الحالي' : 'Based on current progress'}
+src/components/Resources.tsx: { id: 'all', label: lang === 'ar' ? 'الكل' : 'Tout', icon: Layers },
+src/components/Resources.tsx: { id: 'youtube', label: lang === 'ar' ? 'قنوات يوتيوب' : 'Chaînes YouTube', icon: Video },
+src/components/Resources.tsx: { id: 'website', label: lang === 'ar' ? 'مواقع تعليمية' : 'Sites Web', icon: ExternalLink },
+src/components/Resources.tsx: { id: 'app', label: lang === 'ar' ? 'تطبيقات' : 'Applications', icon: Smartphone },
+src/components/Resources.tsx: { id: 'file', label: lang === 'ar' ? 'ملخصات و ملفات' : 'Fichiers & Résumés', icon: FileText },
+src/components/Resources.tsx: ? (lang === 'ar' ? "الوصول إلى أفضل المحتويات التعليمية." : "Accède aux meilleurs contenus.")
+src/components/Resources.tsx: : (lang === 'ar' ? "المصادر التي فضلتها." : "Retrouve tes favoris.")
+src/components/Resources.tsx: lang === 'ar' ? "right-4" : "left-4"
+src/components/Resources.tsx: placeholder={lang === 'ar' ? "البحث عن درس..." : "Rechercher un cours..."}
+src/components/Resources.tsx: lang === 'ar' ? "pr-12 pl-6" : "pl-12 pr-6"
+src/components/Resources.tsx: {lang === 'ar' ? 'المواد:' : 'Matières :'}
+src/components/Resources.tsx: {lang === 'ar' ? 'مسح الكل' : 'Effacer'}
+src/components/Resources.tsx: {lang === 'ar' ? 'الأساتذة:' : 'Professeurs :'}
+src/components/Resources.tsx: {lang === 'ar' ? 'مسح الكل' : 'Effacer'}
+src/components/Resources.tsx: {resource.type === 'pdf' ? (lang === 'ar' ? "تحميل الملف" : "Télécharger le fichier") :
+src/components/Resources.tsx: resource.type === 'video' ? (lang === 'ar' ? "مشاهدة الفيديو" : "Voir la vidéo") :
+src/components/Resources.tsx: (lang === 'ar' ? "زيارة الموقع" : "Visiter le site")}
+src/components/Resources.tsx: lang === 'ar' ? "rotate-180 group-hover/btn:-translate-x-1" : "group-hover/btn:translate-x-1"
+src/components/Resources.tsx: {analysis ? (lang === 'ar' ? 'إعادة التحليل' : 'Relancer l\'analyse') : t.analyze_notes}
+src/components/Resources.tsx: {lang === 'ar' ? "أضف علاماتك في لوحة التحكم للسماح بالتحليل." : "Ajoute tes notes dans le tableau de bord pour permettre l'analyse."}
+src/components/Resources.tsx: <h3 className="text-xl font-bold text-slate-900">{lang === 'ar' ? "رفع الملفات" : "Charger des fichiers"}</h3>
+src/components/Resources.tsx: {lang === 'ar' ? "ارفع دروسك أو ملخصاتك لاستخدامها مع الذكاء الاصطناعي." : "Charge tes cours ou résumés pour les utiliser avec l'IA."}
+src/components/Resources.tsx: <p className="font-bold text-slate-900 mb-1">{lang === 'ar' ? "اضغط للرفع" : "Clique pour uploader"}</p>
+src/components/Resources.tsx: <p className="text-xs text-slate-400">{lang === 'ar' ? "أي صيغة (PDF, DOCX, JPG...)" : "Tous formats (PDF, DOCX, JPG...)"}</p>
+src/components/Resources.tsx: {lang === 'ar' ? 'مختار' : 'Sélectionné'}
+src/components/Resources.tsx: <p className="text-xs text-slate-400 font-bold uppercase tracking-widest">{lang === 'ar' ? "لا توجد ملفات" : "Aucun fichier"}</p>
+src/components/Resources.tsx: {lang === 'ar' ? "أنشئ بطاقات مراجعة بنقرة واحدة." : "Crée des cartes de révision en un clic."}
+src/components/Resources.tsx: placeholder={lang === 'ar' ? "الموضوع (مثال: الانقسام الخيطي، ثورة التحرير...)" : "Sujet (ex: La mitose, Guerre de libération...)"}
+src/components/Resources.tsx: {isGeneratingFlashcards ? (lang === 'ar' ? 'جاري التوليد...' : 'Génération...') : t.generate}
+src/components/Resources.tsx: {lang === 'ar' ? "ملخصات منظمة للبكالوريا الجزائرية." : "Des résumés structurés pour le Bac algérien."}
+src/components/Resources.tsx: placeholder={lang === 'ar' ? "الموضوع (مثال: النهايات والاتصال، الأحماض...)" : "Sujet (ex: Limites et continuité, Les acides...)"}
+src/components/Resources.tsx: {isGeneratingSummary ? (lang === 'ar' ? 'جاري التوليد...' : 'Génération...') : t.generate}
+src/components/Resources.tsx: {viewMode === 'favorites' ? t.no_favorites : (lang === 'ar' ? "لم يتم العثور على أي مصدر" : "Aucune ressource trouvée")}
+src/components/Resources.tsx: ? (lang === 'ar' ? "اضغط على النجمة لحفظ مصادرك المفضلة." : "Clique sur l'étoile pour sauvegarder tes ressources préférées.")
+src/components/Resources.tsx: : (lang === 'ar' ? "حاول تغيير معايير البحث الخاصة بك." : "Essaie de modifier tes critères de recherche.")
+src/components/AverageCalculator.tsx: {lang === 'ar' ? "حاسبة المعدل" : "Calculateur de Moyenne"}
+src/components/AverageCalculator.tsx: {lang === 'ar' ? "احسب معدلك للبكالوريا أو للسنة الدراسية (3 ثانوي)." : "Calcule ta moyenne pour le Bac ou l'année scolaire (3AS)."}
+src/components/AverageCalculator.tsx: {lang === 'ar' ? "البكالوريا" : "Baccalauréat"}
+src/components/AverageCalculator.tsx: {lang === 'ar' ? "السنة الدراسية" : "Année Scolaire"}
+src/components/AverageCalculator.tsx: {lang === 'ar' ? "إدخال العلامات" : "Saisie des notes"}
+src/components/AverageCalculator.tsx: {lang === 'ar' ? "يرجى اختيار الشعبة الصحيحة" : "Veuillez choisir la bonne filière"}
+src/components/AverageCalculator.tsx: {lang === 'ar' ? "احسب المعدل" : "Calculer la moyenne"}
+src/components/AverageCalculator.tsx: {lang === 'ar' ? "مسح" : "Réinitialiser"}
+src/components/AverageCalculator.tsx: {lang === 'ar' ? "النتيجة" : "Résultat"}
+src/components/AverageCalculator.tsx: {result >= 10 ? (lang === 'ar' ? "ناجح" : "Admis") : (lang === 'ar' ? "راسب" : "Ajourné")}
+src/components/AverageCalculator.tsx: {lang === 'ar' ? "أدخل العلامات للحساب" : "Saisis tes notes"}
+src/components/AverageCalculator.tsx: {lang === 'ar' ? "معلومات" : "Informations"}
+src/components/AverageCalculator.tsx: ? (lang === 'ar' ? "يتم حساب معدل البكالوريا بضرب معدل كل مادة في معاملها وقسمة المجموع على مجموع المعاملات." : "La moyenne du Bac est calculée en multipliant la moyenne de chaque matière par son coefficient.")
+src/components/AverageCalculator.tsx: : (lang === 'ar' ? "صيغة حساب معدل المادة: (التقويم + الأعمال + الفرض + الاختبار × 2) / 5." : "Formule de calcul : (CC + TP + F + Exam × 2) / 5.")
+src/components/AverageCalculator.tsx: {lang === 'ar' ? "تأكد من اختيار الشعبة الصحيحة قبل البدء في إدخال العلامات." : "Assure-toi de choisir la bonne filière avant de commencer la saisie."}
+src/components/DailyMotivation.tsx: <p className="text-xl font-black text-slate-900 leading-tight mb-2" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+src/components/DailyMotivation.tsx: <p className="text-lg font-bold text-slate-800 leading-tight mb-2" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+src/components/DailyMotivation.tsx: {lang === 'ar' ? "إلهام اليوم" : "Inspiration du jour"}
+src/components/DailyMotivation.tsx: {lang === 'ar' ? "كلمات لتعزيز عزيمتك" : "Des mots pour booster ta détermination"}
+src/components/DailyMotivation.tsx: {lang === 'ar' ? "صباح الخير!" : "Bonjour !"}
+src/components/DailyMotivation.tsx: {lang === 'ar' ? "إليك جرعتك اليومية من التحفيز" : "Voici ta dose quotidienne de motivation"}
+src/components/DailyMotivation.tsx: {lang === 'ar' ? "ابدأ الدراسة" : "Commencer à étudier"}
+src/components/Analytics.tsx: }[lang === 'ar' ? 'ar' : 'fr'];
+src/components/Analytics.tsx: <div className="space-y-6 md:space-y-8 pb-12" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+src/components/Analytics.tsx: <div className={cn("pr-2 md:pr-4", lang === 'ar' ? "pl-2 md:pl-4 pr-0" : "pr-2 md:pr-4")}>
+src/components/Analytics.tsx: {lang === 'ar' ? "إعادة ضبط الكل" : "Tout réinitialiser"}
+src/components/Analytics.tsx: {timeRange === 'day' ? (lang === 'ar' ? 'وقت الدراسة اليوم' : "Temps d'étude aujourd'hui") :
+src/components/Analytics.tsx: (lang === 'ar' ? 'تطور وقت الدراسة الشهري' : "Évolution mensuelle du temps d'étude")}
+src/components/Analytics.tsx: formatter={(value: any) => [`${value} ${lang === 'ar' ? 'ساعة' : 'h'}`, t.studyTime]}
+src/components/Analytics.tsx: <BarChart data={subjectData} layout="vertical" margin={{ left: lang === 'ar' ? 0 : 20, right: lang === 'ar' ? 20 : 0 }}>
+src/components/Analytics.tsx: <h3 className="text-lg md:text-xl font-black text-slate-900">{lang === 'ar' ? 'توازن المواد' : 'Équilibre des Matières'}</h3>
+src/components/Analytics.tsx: {lang === 'ar' ? 'هنا ترى توزيع قوتك في جميع المواد.' : 'Visualise la maîtrise de chacune de tes matières.'}
+src/components/Analytics.tsx: <h3 className="text-xl font-black text-slate-900">{lang === 'ar' ? 'توزيع الوقت' : 'Temps par Matière'}</h3>
+src/components/Analytics.tsx: <h3 className="text-xl font-black text-slate-900">{lang === 'ar' ? 'مواد ضعيفة' : 'Matières Faibles'}</h3>
+src/components/Analytics.tsx: {lang === 'ar' ? "تقرير الذكاء الاصطناعي اليومي" : "Rapport IA Quotidien"}
+src/components/Analytics.tsx: {lang === 'ar' ? "تحليل ذكي ليومك الدراسي." : "Analyse intelligente de ta journée d'étude."}
+src/components/Analytics.tsx: {lang === 'ar' ? "توليد التقرير" : "Générer le rapport"}
+src/components/Analytics.tsx: ? (lang === 'ar' ? "اضغط على الزر أعلاه لتحليل أنشطتك اليومية." : "Clique sur le bouton ci-dessus pour analyser tes activités du jour.")
+src/components/Analytics.tsx: : (lang === 'ar' ? "لم يتم تسجيل أي نشاط اليوم بعد." : "Aucune activité enregistrée aujourd'hui pour le moment.")
+src/components/Analytics.tsx: {lang === 'ar' ? "نقاطي (معدلات المواد)" : "Mes Notes (Moyennes)"}
+src/components/Analytics.tsx: {lang === 'ar' ? "أدخل نقاطك في كل مادة لحساب معدلك العام." : "Saisis tes notes pour affiner tes analyses."}
+src/components/Analytics.tsx: {lang === 'ar' ? "حفظ النقاط" : "Enregistrer les notes"}
+src/components/Analytics.tsx: const dateStr = today.toLocaleDateString(lang === 'ar' ? 'ar-DZ' : 'fr-FR', {
+src/components/Analytics.tsx: <h3 className="text-xl font-black text-slate-900">{lang === 'ar' ? "ذاكرة الأنشطة" : "Mémoire des Activités"}</h3>
+src/components/Analytics.tsx: ? (lang === 'ar' ? `أكملت: ${log.title}` : `Terminé : ${log.title}`)
+src/components/NotificationCenter.tsx: lang === 'ar' ? "md:left-0 md:origin-top-left" : "md:right-0 md:origin-top-right"
+src/components/NotificationCenter.tsx: {lang === 'ar' ? 'التنبيهات' : 'Notifications'}
+src/components/NotificationCenter.tsx: {unreadCount} {lang === 'ar' ? 'غير مقروءة' : 'non lues'}
+src/components/NotificationCenter.tsx: {lang === 'ar' ? 'قراءة الكل' : 'Tout lire'}
+src/components/NotificationCenter.tsx: {lang === 'ar' ? 'تحديد كمقروء' : 'Marquer comme lu'}
+src/components/NotificationCenter.tsx: {lang === 'ar' ? 'كل شيء هادئ هنا' : 'Tout est calme ici'}
+src/components/NotificationCenter.tsx: {lang === 'ar' ? 'ليس لديك أي تنبيهات حالياً.' : "Tu n'as aucune notification pour le moment."}
+src/App.tsx: case 'calendar': return { label: lang === 'ar' ? 'التقويم' : 'Calendrier', icon: Calendar };
+src/App.tsx: case 'average': return { label: lang === 'ar' ? 'حساب المعدل' : 'Moyenne', icon: Calculator };
+src/App.tsx: case 'analytics': return { label: lang === 'ar' ? 'التحليلات' : 'Analytics', icon: BarChart3 };
+src/App.tsx: case 'settings': return { label: lang === 'ar' ? 'الإعدادات' : 'Paramètres', icon: SettingsIcon };
+src/App.tsx: <div className="min-h-screen bg-slate-50 flex" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+src/App.tsx: lang === 'ar' ? "lg:mr-64 lg:ml-0" : "lg:ml-64 lg:mr-0"
+src/App.tsx: {activeTab === 'calendar' && (lang === 'ar' ? "نظم مراجعاتك بذكاء." : "Organise tes révisions intelligemment.")}
+src/App.tsx: {activeTab === 'chatbot' && (lang === 'ar' ? "اطرح أسئلتك حول أي مادة." : "Pose tes questions sur n'importe quelle matière.")}
+src/App.tsx: {activeTab === 'resources' && (lang === 'ar' ? "الوصول إلى المصادر التعليمية وأدوات الذكاء الاصطناعي." : "Accède aux ressources pédagogiques et outils d'IA.")}
+src/App.tsx: {activeTab === 'average' && (lang === 'ar' ? "احسب معدلك بسهولة." : "Calcule ta moyenne facilement.")}
+src/App.tsx: {activeTab === 'gamification' && (lang === 'ar' ? "اكتشف أوسمتك ومستواك الحالي." : "Découvre tes badges et ton niveau actuel.")}
+src/App.tsx: {activeTab === 'analytics' && (lang === 'ar' ? "حلل أداءك وتقدمك." : "Analyse tes performances et tes progrès.")}
+src/App.tsx: {activeTab === 'settings' && (lang === 'ar' ? "تخصيص تجربتك." : "Personnalise ton expérience.")}
+src/services/geminiService.ts: const timeStr = now.toLocaleTimeString(lang === 'ar' ? 'ar-DZ' : 'fr-FR', { hour: '2-digit', minute: '2-digit' });
+src/services/geminiService.ts: const dateStr = now.toLocaleDateString(lang === 'ar' ? 'ar-DZ' : 'fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+src/services/geminiService.ts: return lang === 'ar' ? "عذراً، لم أتمكن من إنشاء النصائح في الوقت الحالي. حاول مرة أخرى لاحقاً!" : "Désolé, je n'ai pas pu générer de conseils pour le moment. Réessaie plus tard !";
+src/services/geminiService.ts: const timeStr = now.toLocaleTimeString(lang === 'ar' ? 'ar-DZ' : 'fr-FR', { hour: '2-digit', minute: '2-digit' });
+src/services/geminiService.ts: const dateStr = now.toLocaleDateString(lang === 'ar' ? 'ar-DZ' : 'fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+src/services/geminiService.ts: successMessages.push(lang === 'ar' ? `تم إضافة المهمة "${args.title}" بنجاح إلى مهامك!` : `Tâche "${args.title}" ajoutée avec succès !`);
+src/services/geminiService.ts: successMessages.push(lang === 'ar' ? `تم إضافة الحصة "${args.title}" بنجاح إلى التقويم الخاص بك!` : `Session "${args.title}" ajoutée avec succès au calendrier !`);
+src/services/geminiService.ts: return lang === 'ar' ? "عذراً، واجهت مشكلة تقنية صغيرة. هل يمكنك إعادة صياغة سؤالك؟" : "Oups, j'ai eu un petit problème technique. Peux-tu reformuler ta question ?";
+src/services/geminiService.ts: return lang === 'ar' ? "خطأ أثناء تحليل الأداء." : "Erreur lors de l'analyse des performances.";
+src/services/geminiService.ts: return lang === 'ar' ? "خطأ أثناء إنشاء بطاقات المراجعة." : "Erreur lors de la génération des flashcards.";
+src/services/geminiService.ts: return lang === 'ar' ? "خطأ أثناء إنشاء الملخص." : "Erreur lors de la génération du résumé.";
+src/services/geminiService.ts: return lang === 'ar' ? "خطأ أثناء إنشاء التقرير اليومي." : "Erreur lors de la génération du rapport quotidien.";
+src/hooks/useReminders.ts: title: lang === 'ar' ? 'تذكير بمهمة 🔔' : 'Rappel de tâche 🔔',
+src/hooks/useReminders.ts: message: lang === 'ar' ? `حان الوقت لـ: ${task.title}` : `Il est l'heure de : ${task.title}`,
+src/hooks/useReminders.ts: title: lang === 'ar' ? 'تذكير بجلسة دراسة 🔔' : 'Rappel de session 🔔',
+src/hooks/useReminders.ts: message: lang === 'ar' ? `تبدأ جلستك الآن: ${session.title}` : `Ta session commence : ${session.title}`,

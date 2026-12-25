@@ -1,0 +1,219 @@
+Tu as gagné ${pointsEarned} points !
+Déconnexion
+Des mots pour booster ta détermination
+Détails
+tâches
+Découvre tes badges et ton niveau actuel.
+Matière
+Sites Web
+Personnalise ton expérience.
+Objectifs de révision
+-100%
+Aucune tâche pour aujourd'hui. Profite bien !
+Google
+Priorité
+Croissant
+Basse
+Organise tes révisions intelligemment.
+Marquer comme lu
+Aujourd'hui
+Rechercher un cours...
+left-0
+Temps d'étude aujourd'hui
+Chaînes YouTube
+Nouvelle Session
+Tâche "${args.title}" ajoutée avec succès !
+Arrêter session
+Planning de Révision - Bac Tracker
+Tout
+Algérie (DzBac Cloud)
+Notifications
+h
+Tu n'as aucune notification pour le moment.
+Applications
+Tout réinitialiser
+Clique sur l'étoile pour sauvegarder tes ressources préférées.
+Commencer à étudier
+Ex: Révision Maths
+Générer mon plan
+Admis
+ltr
+Le contenu de "${uploadedFiles[selectedFileIndex].name}" sera utilisé comme référence lors de la génération.
+Ajourné
+Ajouter session
+Jours
+Votre navigateur ne supporte pas la lecture de vidéos.
+Résumer cours
+Compléter la session
+Rappel:
+Date d\
+Voici ta dose quotidienne de motivation
+Matin (08:00 - 12:00)
+Statut détaillé par matière
+Mémoire du jour
+non lues
+Tout est sous contrôle !
+Évolution mensuelle du temps d'étude
+Plan d\
+Personnalise les couleurs de ton espace.
+Baccalauréat
+Mémoire Active
+Planning
+Saisis tes notes pour affiner tes analyses.
+Glisser pour ajuster
+Prochaines sessions
+Haute
+Formule de calcul : (CC + TP + F + Exam × 2) / 5.
+Aucune session prévue pour ce jour.
+Aucun objectif de révision fixé pour le moment.
+Home
+Sujet (ex: Limites et continuité, Les acides...)
+Fichiers & Résumés
+Félicitations !
+Visiter le site
+Continuer l\
+Tout est calme ici
+Live Rankings
+Aucun fichier
+Toutes les progressions ont été remises à zéro.
+Soir (19:00 - 22:30)
+Terminé : ${log.title}
+Clique sur le bouton ci-dessus pour analyser tes activités du jour.
+Calendrier lié avec succès (simulation).
+Relancer l\
+Mes Notes (Moyennes)
+Sujet (ex: La mitose, Guerre de libération...)
+Rappel configuré 🔔
+Compte
+Équilibre des Matières
+Planning IA
+En ligne pour t'aider
+Accès rapide
+pl-12 pr-6
+pr-2 md:pr-4
+Matières Faibles
+Bonjour, ${userProfile.displayName}
+group-hover/btn:translate-x-1
+Visualise la maîtrise de chacune de tes matières.
+Année Scolaire
+Erreur lors de la génération des flashcards.
+Sélectionné
+Enregistrer
+C'est l'heure de : ${task.title}
+Planning demain
+Statistiques de Temps
+Envoyer un rappel de test maintenant
+Calcule ta moyenne pour le Bac ou l'année scolaire (3AS).
+Heure
+Espace libre
+fr
+Priorités
+Obtiens un emploi du temps personnalisé basé sur tes performances.
+Veuillez choisir la bonne filière
+Réinitialiser
+Charge tes cours ou résumés pour les utiliser avec l'IA.
+Après-midi (13:30 - 17:30)
+Progression
+Essaie de modifier tes critères de recherche.
+Tu as gagné des points d\
+left-0 rounded-tr-[24px]
+Erreur lors de la génération du rapport quotidien.
+Calcule ta moyenne facilement.
+Ajoute manuellement une session
+Retrouve tes favoris.
+Objectif global
+Supprimer
+Détails de la session...
+Based on current progress
+Général
+Matière à réviser
+lg:ml-64 lg:mr-0
+Voir tout
+Assure-toi de choisir la bonne filière avant de commencer la saisie.
+Maths, Physique...
+Description
+Rappel de session 🔔
+Aucune ressource trouvée
+Décroissant
+Exporter PDF
+Aucune activité enregistrée aujourd'hui pour le moment.
+Annuler
+md:right-0 md:origin-top-right
+atteints
+Bonjour !
+Matières Négligées
+Créer quiz
+La moyenne du Bac est calculée en multipliant la moyenne de chaque matière par son coefficient.
+Inspiration du jour
+Calculateur de Moyenne
+Erreur lors de l'analyse des performances.
+Désolé, je n'ai pas pu générer de conseils pour le moment. Réessaie plus tard !
+Télécharger le fichier
+Démarrer session
+07 — 11 Juin 2026
+Calculer la moyenne
+Temps par Matière
+Calendrier
+Saisis tes notes
+Ta session commence : ${session.title}
+Génère intelligemment ton emploi du temps pour la semaine prochaine afin d\
+Taux d'heures et minutes d'étude hebdomadaire
+Pause
+Résultat
+Générer le rapport
+Il est l'heure de : ${task.title}
+Des résumés structurés pour le Bac algérien.
+Terminé
+Crée des cartes de révision en un clic.
+Informations
+Ajouter
+Paramètres
+Ajoute tes notes dans le tableau de bord pour permettre l'analyse.
+Voir la vidéo
+Pose tes questions sur n'importe quelle matière.
+Rappel de tâche 🔔
+Mémoire des Activités
+Durée (min)
+Thème & Couleurs
+Voir planning
+Période du Bac :
+Session "${args.title}" ajoutée avec succès au calendrier !
+left-4
+Analyse intelligente de ta journée d'étude.
+Progression réinitialisée
+Aucune session programmée pour le moment.
+Modifier Session
+Focus
+Enregistrer les notes
+Charger des fichiers
+Jour
+Objectifs
+Matières :
+Saisie des notes
+Date
+Génération...
+Calendrier Intelligent
+Nouveau Titre Débloqué !
+fr-FR
+Clique pour uploader
+Verrouillé
+Actualiser le plan
+Effacer
+Rapport IA Quotidien
+Tout lire
+Analyse tes performances et tes progrès.
+Accède aux ressources pédagogiques et outils d'IA.
+Moyenne
+Analytics
+Rechercher une matière...
+Professeurs :
+-left-1
+Tous formats (PDF, DOCX, JPG...)
+Accède aux meilleurs contenus.
+Semaine
+On te rappellera ça le moment venu !
+Erreur lors de la génération du résumé.
+Titre
+Déconnecte-toi de ton compte en toute sécurité.
+Rappel de tâche ! 🔔
+JOUR

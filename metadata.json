@@ -1,0 +1,10 @@
+{
+  "name": "Bac Tracker",
+  "description": "Assistant intelligent pour le Bac en Algérie. Planning personnalisé par IA, rappels intelligents sur smartphone, et ressources pédagogiques modernes.",
+  "requestFramePermissions": [
+    "notifications"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
